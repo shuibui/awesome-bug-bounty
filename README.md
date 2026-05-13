@@ -537,6 +537,7 @@ A comprehensive curated list of Bug Bounty Programs and write-ups from the Bug B
 ## Aggregators
 
 - [BountyHQ](https://bountyhq.secapps.com/)
+- [RustChain](https://github.com/Scottcjn/RustChain) — Proof-of-Antiquity blockchain, vintage hardware earns higher rewards
 
 ## License
 
